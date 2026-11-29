@@ -19,9 +19,12 @@ export default function ThreeD() {
 	return (
 		<div className="flex flex-col gap-8 py-12">
 			<div>
-				<h1 className="text-2xl font-semibold">3D STL</h1>
+				<h1 className="text-2xl font-semibold">
+					3D STL
+				</h1>
 				<p className="mt-2">
-					Printable 3D models for functional parts.
+					Printable 3D models for functional
+					parts.
 				</p>
 			</div>
 
@@ -38,7 +41,9 @@ export default function ThreeD() {
 					>
 						<div className="flex flex-col gap-1">
 							<Link
-								href={project.href as Route}
+								href={
+									project.href as Route
+								}
 								className="font-semibold text-accent hover:underline"
 							>
 								{project.label}
