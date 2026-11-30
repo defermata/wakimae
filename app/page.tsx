@@ -33,7 +33,9 @@ export default function Home() {
 			<div className="text-center">
 				<h1 className="text-2xl font-semibold">
 					Need Something From{" "}
-					<span className="text-accent">Wakimae</span>
+					<span className="text-accent">
+						Wakimae
+					</span>
 					{"?"}
 				</h1>
 			</div>
@@ -42,7 +44,10 @@ export default function Home() {
 				{services.map(({ label, color }) => (
 					<li key={label}>
 						<div
-							style={{ backgroundColor: color }}
+							style={{
+								backgroundColor:
+									color,
+							}}
 							className={`${serviceBox} transition hover:brightness-90`}
 						>
 							{label}
@@ -52,33 +57,42 @@ export default function Home() {
 			</ul>
 
 			<div className="text-center text-sm">
-				<span className="text-warning">*</span>for contact details, see{" "}
-				<Link href="/profile" className="text-accent hover:underline">
+				<span className="text-warning">*</span>for
+				contact details, see{" "}
+				<Link
+					href="/profile"
+					className="text-accent hover:underline"
+				>
 					/profile
 				</Link>
 			</div>
 
 			<div>
 				<h2 className="text-xl font-semibold">
-					What does <span className="text-accent">Wakimae</span> do?
+					What does{" "}
+					<span className="text-accent">
+						Wakimae
+					</span>{" "}
+					do?
 				</h2>
 				<p className="mt-2">
-					I openly accept custom requests. For day-to-day work, I
-					handle low-voltage electrical and electronic devices,
-					ranging from phones and computers all the way to working on
-					microcontrollers like Arduino, ESP32, and the Raspberry Pi
-					Pico series.
+					I&apos;m open to custom requests. Most
+					days, I work with low-voltage
+					electronics, from phones and computers
+					to microcontrollers like Arduino, ESP32,
+					and the Raspberry Pi Pico series.
 				</p>
 				<p className="mt-4">
-					In my spare time, I do a bit of coding, mainly in Rust and
-					C. But don&apos;t worry, if you need me to build you a
-					website, or just want to consult on a technical problem
-					you&apos;re dealing with in a different programming
-					language, just hit me up.
+					In my spare time, I write code, mainly
+					in Rust and C. If you need a website
+					built or want help with a technical
+					problem in another language, just hit me
+					up.
 				</p>
 				<p className="mt-4">
-					Recently I&apos;ve taken an interest in CAD, so I do have
-					some 3D models, mostly functional parts. Feel free to visit{" "}
+					Recently, I took an interest in CAD and
+					started creating a few functional 3D
+					models. Feel free to visit{" "}
 					<Link
 						href="/design"
 						className="text-accent hover:underline"
@@ -94,12 +108,17 @@ export default function Home() {
 					So what&apos;s the limitation?
 				</h2>
 				<p className="mt-2">
-					There are no limitations on requests. Just tell me your
-					problem and I will adjust based on scale and budget. The
-					rule is simple: if the end product will be used to{" "}
-					<span className="text-warning">HURT OTHERS</span>, even the
-					slightest, you can throw that idea into the bin.
-				</p>
+					There are no strict limits on what you
+					can ask for. Just tell me your problem,
+					and I&apos;ll adjust based on scale and
+					budget. My only rule is simple: if the
+					end product will be used to{" "}
+					<span className="text-warning">
+						HURT OTHERS
+					</span>
+					, even in the slightest, you can throw
+					that idea in the bin.
+				</p>{" "}
 			</div>
 		</div>
 	);
