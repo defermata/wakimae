@@ -10,6 +10,7 @@ const services: Service[] = [
 	{ label: "3D Design", color: "#e8d9c0" },
 	{ label: "Electrical & Electronic", color: "#d9e2c8" },
 	{ label: "Programming", color: "#d6dbe8" },
+	{ label: "Networking", color: "#e2d5e8" },
 ];
 
 const serviceBox = "block border-2 border-foreground px-6 py-4 text-center";
@@ -65,6 +66,30 @@ export default function Home() {
 				>
 					/profile
 				</Link>
+			</div>
+
+			<div>
+				<h2 className="text-xl font-semibold">Guide</h2>
+				<ul className="mt-2 list-disc space-y-1 pl-5">
+					<li>
+						This site is text-based: kept as
+						light as possible.
+					</li>
+					<li>
+						Responsiveness is poor, since
+						it&apos;s optimized for portrait
+						tablets (even then, it still
+						breaks).
+					</li>
+					<li>
+						Any clickable path will always
+						look like this{" "}
+						<span className="text-accent">
+							/click-me
+						</span>
+						.
+					</li>
+				</ul>
 			</div>
 
 			<div>
