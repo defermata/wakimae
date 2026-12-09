@@ -4,4 +4,4 @@
 - [x] 23.11.26 | deciding the writing page style for flip4
 - [x] 29.11.26 | working on breakdown lacia mechanism
 - [ ] 9.12.26 | figuring out /yap or /blog for writing purpose + add the design
-- [ ] 9.12.26 | adding guides to root page
+- [x] 9.12.26 | adding guides to root page
